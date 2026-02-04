@@ -15,6 +15,7 @@ The model analyzes factors such as population density, average income, fuel pric
 ---
 
 
+
 ## 🛠️ Tech Stack
 - Python  
 - Pandas, NumPy  
